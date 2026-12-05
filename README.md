@@ -29,6 +29,10 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 - Diversify supplier contracts to avoid single-supplier risk.
 - Direct support to the two low-coverage archetypes.
 - Use the driver model for screening and forecasting, not for proving cause.
+
+> **[Open the live dashboard](https://devk-stack.github.io/COVID-vaccine-rollout/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_supplier_share.png)
 - Publish manufacturer-level data everywhere.
 
 > **Data note:** Manufacturer data covers 44 countries only. Driver model shows association, not cause; with ~170 countries its accuracy is indicative.
