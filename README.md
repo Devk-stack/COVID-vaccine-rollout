@@ -1,5 +1,9 @@
 # COVID-19 vaccines: who supplied the doses and who rolled out fastest?
 
+> **[Open the live dashboard](https://devk-stack.github.io/COVID-vaccine-rollout/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_supplier_share.png)
+
 
 ## The answer
 **Two mRNA makers supplied 87% of the 3.5 billion doses** reported by manufacturer, and **national income set the pace of rollout.** A clustering model sorts 157 countries into four archetypes, and a driver model shows which country traits predict final coverage.
