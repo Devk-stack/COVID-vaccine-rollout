@@ -4,7 +4,6 @@
 
 ![Key chart](charts/01_supplier_share.png)
 
-
 ## The answer
 **Two mRNA makers supplied 87% of the 3.5 billion doses** reported by manufacturer, and **national income set the pace of rollout.** A clustering model sorts 157 countries into four archetypes, and a driver model shows which country traits predict final coverage.
 
@@ -20,7 +19,7 @@
 
 ![05 rollout archetypes](charts/05_rollout_archetypes.png)
 
-_Interactive dashboard: download `dashboard.html` and open it in any browser (GitHub shows HTML files as code, not as a page)._
+*Interactive dashboard: [open it live](https://devk-stack.github.io/COVID-vaccine-rollout/dashboard.html) (also in the repo as `dashboard.html`).*
 
 ## What we found
 1. **Supply was concentrated.** Pfizer/BioNTech supplied 66% and Moderna 21%.
@@ -34,9 +33,6 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 - Direct support to the two low-coverage archetypes.
 - Use the driver model for screening and forecasting, not for proving cause.
 
-> **[Open the live dashboard](https://devk-stack.github.io/COVID-vaccine-rollout/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
-
-![Key chart](charts/01_supplier_share.png)
 - Publish manufacturer-level data everywhere.
 
 > **Data note:** Manufacturer data covers 44 countries only. Driver model shows association, not cause; with ~170 countries its accuracy is indicative.
